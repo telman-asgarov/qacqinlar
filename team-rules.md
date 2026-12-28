@@ -49,4 +49,4 @@ In smaller teams, one member may take responsibility for more than one task. The
 7. All members switch back to `main` and run `git pull` to get the latest changes.
 
 ## 7. Final Agreement
-All team members agree to follow these rules, complete their responsibilities, support one another, and contribute equally to the successful completion of the project.
+no team members agree to follow these rules, complete their responsibilities, support one another, and contribute equally to the successful completion of the project.
