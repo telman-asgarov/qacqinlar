@@ -4,6 +4,8 @@
 
 We are **Qaçqınlar**, a team of students working together as a small development team. Our name represents our team identity, while our goal is to learn, grow, and improve our skills through collaboration.
 
+Team adi qacqinlardi cunki her birimiz oz qrupumuzdan qacqin dusub bir qrupa yigilmisiq.
+
 ## Our Mission
 
 Our mission is to build our first shared GitHub repository and gain practical experience with Git and GitHub.
