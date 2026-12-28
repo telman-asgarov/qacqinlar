@@ -1,3 +1,4 @@
 telman: telman-asgarov
 hamida: hamidakzml
-turkan:
+turkan:sturkan28
+ali: AliPirmun
